@@ -1,7 +1,3 @@
-<p align="center">
-<img width="1400" height="350" alt="Gemini_Generated_Image_bbt15vbbt15vbbt1" src="https://media.licdn.com/dms/image/v2/D4D16AQGNAFnYyWNSnQ/profile-displaybackgroundimage-shrink_350_1400/B4DaBUYtFwJcAU-/0/1788122157716?e=1796256000&v=beta&t=XHHcokdbw2tYJypN9ZL6K4Nb4wovjIyhgdZGrClVBmI" />
-</p>
-
 <h1 align="center">Hi 👋, I'm Görkem.</h1>
 <i><h3 align="center">A passionate backend/ai business developer from Turkey 	&#x1f1f9;&#x1f1f7;</h3></i>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=onder17&label=Profile%20views&color=0e75b6&style=flat" alt="onder17" /> </p>
